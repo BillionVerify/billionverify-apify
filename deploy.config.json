@@ -1,0 +1,44 @@
+{
+    "actors": {
+        "email-checker": {
+            "freePlanMaxEmailsPerRun": null,
+            "store": {
+                "categories": [
+                    "LEAD_GENERATION",
+                    "MARKETING",
+                    "AUTOMATION"
+                ],
+                "seoTitle": "Email Verifier: Bulk Email Validation & List Cleaning",
+                "seoDescription": "Verify email lists in bulk. Detect invalid, catch-all, disposable and role-based emails with a quality score. $1 per 1,000 emails; unknown results are free.",
+                "isSourceCodeHidden": true,
+                "defaultRunOptions": {
+                    "build": "latest",
+                    "timeoutSecs": 3600,
+                    "memoryMbytes": 256
+                },
+                "pricingInfos": [
+                    {
+                        "pricingModel": "PAY_PER_EVENT",
+                        "pricingPerEvent": {
+                            "actorChargeEvents": {
+                                "apify-actor-start": {
+                                    "eventTitle": "Actor start",
+                                    "eventDescription": "Charged once when the Actor starts running.",
+                                    "eventPriceUsd": 5e-05
+                                },
+                                "email-verified": {
+                                    "eventTitle": "Email verified",
+                                    "eventDescription": "One email with a definitive result (valid, invalid, catch-all, disposable, role or risky). Unknown results and malformed strings are free.",
+                                    "eventPriceUsd": 0.001,
+                                    "isPrimaryEvent": true
+                                }
+                            }
+                        },
+                        "minimalMaxTotalChargeUsd": 0.01,
+                        "isPPEPlatformUsagePaidByUser": false
+                    }
+                ]
+            }
+        }
+    }
+}

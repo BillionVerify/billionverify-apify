@@ -1,0 +1,156 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "type": "object",
+        "properties": {
+            "email": {
+                "type": "string",
+                "description": "The email address as it appeared in the input."
+            },
+            "status": {
+                "type": "string",
+                "description": "Verification verdict: valid, invalid, unknown, risky, disposable, catchall or role. Only unknown means no conclusion."
+            },
+            "score": {
+                "type": "number",
+                "description": "Quality score from 0 to 1."
+            },
+            "is_deliverable": {
+                "type": "boolean",
+                "description": "The mailbox was confirmed to accept mail."
+            },
+            "is_disposable": {
+                "type": "boolean",
+                "description": "Temporary or disposable email provider."
+            },
+            "is_catchall": {
+                "type": "boolean",
+                "description": "The domain accepts mail for any address."
+            },
+            "is_role": {
+                "type": "boolean",
+                "description": "Role-based address such as info@ or sales@."
+            },
+            "is_free": {
+                "type": "boolean",
+                "description": "Free email provider such as Gmail or Outlook."
+            },
+            "domain": {
+                "type": "string",
+                "description": "Email domain."
+            },
+            "reason": {
+                "type": "string",
+                "description": "Detailed reason, e.g. smtp_deliverable, mailbox_not_found, no_mx_records, invalid_syntax."
+            },
+            "smtp_result": {
+                "type": "string",
+                "description": "SMTP outcome: not_checked, deliverable, undeliverable or inconclusive."
+            },
+            "domain_suggestion": {
+                "type": "string",
+                "description": "Suggested correction when the domain looks like a typo."
+            },
+            "mx_records": {
+                "type": [
+                    "array",
+                    "null"
+                ],
+                "items": {
+                    "type": "string"
+                },
+                "description": "MX records of the domain."
+            },
+            "verification_mode": {
+                "type": "string",
+                "description": "How the result was produced (smtp, provider API, cache, syntax_only...)."
+            },
+            "retryable": {
+                "type": "boolean",
+                "description": "Re-running later may give a different result (only for unknown)."
+            },
+            "charged": {
+                "type": "boolean",
+                "description": "Whether this result was charged."
+            },
+            "source": {
+                "type": "object",
+                "description": "The original dataset item or file row the email came from."
+            }
+        },
+        "required": [
+            "email",
+            "status",
+            "charged"
+        ]
+    },
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": {
+                "fields": [
+                    "email",
+                    "status",
+                    "score",
+                    "is_deliverable",
+                    "is_catchall",
+                    "is_disposable",
+                    "is_role",
+                    "is_free",
+                    "reason",
+                    "domain_suggestion",
+                    "charged"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "email": {
+                        "label": "Email",
+                        "format": "text"
+                    },
+                    "status": {
+                        "label": "Status",
+                        "format": "text"
+                    },
+                    "score": {
+                        "label": "Score",
+                        "format": "number"
+                    },
+                    "is_deliverable": {
+                        "label": "Deliverable",
+                        "format": "boolean"
+                    },
+                    "is_catchall": {
+                        "label": "Catch-all",
+                        "format": "boolean"
+                    },
+                    "is_disposable": {
+                        "label": "Disposable",
+                        "format": "boolean"
+                    },
+                    "is_role": {
+                        "label": "Role",
+                        "format": "boolean"
+                    },
+                    "is_free": {
+                        "label": "Free provider",
+                        "format": "boolean"
+                    },
+                    "reason": {
+                        "label": "Reason",
+                        "format": "text"
+                    },
+                    "domain_suggestion": {
+                        "label": "Did you mean",
+                        "format": "text"
+                    },
+                    "charged": {
+                        "label": "Charged",
+                        "format": "boolean"
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "billionverify-apify",
+  "private": true,
+  "type": "module",
+  "description": "BillionVerify Actors for the Apify Store",
+  "workspaces": [
+    "packages/*",
+    "actors/*"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "build": "npm run build --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2",
+    "write-excel-file": "^4.1.12"
+  }
+}

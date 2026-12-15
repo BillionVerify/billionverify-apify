@@ -1,0 +1,17 @@
+{
+  "name": "@billionverify/actor-email-checker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "start:prod": "node dist/main.js",
+    "build": "esbuild src/main.ts --bundle --platform=node --format=esm --target=node22 --outfile=dist/main.js --external:apify --external:csv-parse --external:read-excel-file"
+  },
+  "dependencies": {
+    "@billionverify/core": "*",
+    "apify": "^4.0.0",
+    "csv-parse": "^7.0.3",
+    "read-excel-file": "^9.3.25"
+  }
+}

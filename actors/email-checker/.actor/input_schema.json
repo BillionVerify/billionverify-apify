@@ -1,0 +1,48 @@
+{
+    "title": "Email Verifier input",
+    "type": "object",
+    "schemaVersion": 1,
+    "description": "Add emails in any of the three ways below (you can combine them). Duplicates are removed. You pay only for emails with a definitive result; \"unknown\" results and addresses with invalid syntax are free.",
+    "properties": {
+        "emails": {
+            "title": "Emails",
+            "type": "array",
+            "editor": "stringList",
+            "description": "Email addresses to verify, one per line. You can also paste a comma-separated list.",
+            "prefill": [
+                "support@apify.com",
+                "john.doe@example.com"
+            ]
+        },
+        "datasetIds": {
+            "title": "Datasets from other Actors",
+            "type": "array",
+            "editor": "resourcePicker",
+            "resourceType": "dataset",
+            "resourcePermissions": [
+                "READ"
+            ],
+            "description": "Verify the emails in the output of another Actor run (for example a Google Maps, LinkedIn or leads scraper). Each output row is kept in the result's \"source\" field."
+        },
+        "fileUrls": {
+            "title": "File URLs",
+            "type": "array",
+            "editor": "stringList",
+            "description": "Public links to CSV, TSV, TXT or XLSX files, or Google Sheets links shared as \"Anyone with the link can view\". Up to 200 MB per file."
+        },
+        "emailField": {
+            "title": "Email field or column",
+            "type": "string",
+            "editor": "textfield",
+            "description": "Name of the field (datasets) or column (files) that holds the email. Leave empty to detect it automatically (\"email\", \"Email Address\", \"emails\"...). Nested dataset fields use dots, e.g. \"contact.email\"."
+        },
+        "maxEmails": {
+            "title": "Max emails",
+            "type": "integer",
+            "minimum": 1,
+            "editor": "number",
+            "description": "Stop after this many unique emails. Leave empty to verify everything."
+        }
+    },
+    "required": []
+}

@@ -1,0 +1,12 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Email Verifier output",
+    "properties": {
+        "results": {
+            "type": "string",
+            "title": "Verification results",
+            "description": "One row per unique email with its verdict.",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+        }
+    }
+}

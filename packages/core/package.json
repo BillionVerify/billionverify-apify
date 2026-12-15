@@ -1,0 +1,14 @@
+{
+  "name": "@billionverify/core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./files": "./src/files.ts"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "read-excel-file": "^9.3.25"
+  }
+}
