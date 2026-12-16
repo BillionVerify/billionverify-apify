@@ -1,7 +1,7 @@
 {
     "actorSpecification": 1,
     "name": "email-checker",
-    "title": "Email Checker by BillionVerify",
+    "title": "Email Checker",
     "description": "Verify email lists in bulk: valid, invalid, catch-all, disposable and role-based detection with a 0-1 quality score. Paste emails, chain any scraper's dataset, or load a CSV, XLSX or Google Sheet. Pay only for definitive results.",
     "version": "1.0",
     "buildTag": "latest",

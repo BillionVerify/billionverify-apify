@@ -4,7 +4,7 @@ Apify Actors that wrap the BillionVerify API. Users pay per event on Apify; the 
 
 | Actor | Directory | Store URL | Primary event |
 |---|---|---|---|
-| Email Checker by BillionVerify | `actors/email-checker` | [apify.com/billionverify/email-checker](https://apify.com/billionverify/email-checker) | `email-verified` |
+| Email Checker | `actors/email-checker` | [apify.com/billionverify/email-checker](https://apify.com/billionverify/email-checker) | `email-verified` |
 
 To check addresses without writing code, the [BillionVerify Email Checker](https://billionverify.com/email-checker) is free and needs no sign-up: paste one address for a live SMTP mailbox and catch-all check (up to 20 a day), or paste or upload unlimited lists of up to 1,000 addresses each to screen format, domain mail records, disposable domains, role names and typos.
 

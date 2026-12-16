@@ -1,4 +1,4 @@
-# Email Checker by BillionVerify
+# Email Checker
 
 Verify one email or millions. **Email Checker by BillionVerify** checks every address with live SMTP and mailbox-provider checks and tells you whether it is **valid, invalid, catch-all, disposable, role-based or risky**, with a quality score from 0 to 1. Feed it a pasted list, the output of any scraper on Apify, or a CSV, XLSX or Google Sheet, and get a clean list you can safely send to.
 

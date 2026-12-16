@@ -1,4 +1,4 @@
-# Email Checker by BillionVerify
+# Email Checker
 
 Apify Actor that verifies email lists in bulk with the BillionVerify API: paste emails, chain any scraper's dataset or load a CSV, XLSX or Google Sheet. Run it on the Apify Store at [apify.com/billionverify/email-checker](https://apify.com/billionverify/email-checker).
 
